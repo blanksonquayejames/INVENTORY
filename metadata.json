@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise POS & Inventory System",
+  "description": "An enterprise-grade Point of Sale and Inventory Management System featuring a cash register, bulk inventory management, live receipt previews, and interactive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
